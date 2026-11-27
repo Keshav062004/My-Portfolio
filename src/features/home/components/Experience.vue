@@ -42,7 +42,7 @@ const experiences: Experience[] = [
     role: "Front End Intern",
     company: "CertifyIX",
     location: "Delhi, India (Remote)",
-    dates: "JULY 2026 — Ongoing",
+    dates: "JULY 2026 — Nov 2026",
     logo: "/images/certifyix-logo.png",
     logoAlt: "CertifyIX logo",
     description:
