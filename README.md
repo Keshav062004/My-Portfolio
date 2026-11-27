@@ -4,7 +4,7 @@ Personal portfolio featuring selected software projects, certifications, and con
 
 - **Name:** Keshav Gupta
 - **Email:** keshavgupta072004@gmail.com
-- **Website:** [portfoliioo-xi.vercel.app](https://portfoliioo-xi.vercel.app/)
+- **Website:** [keshavgupta-portfolio.vercel.app](https://keshavgupta-portfolio.vercel.app/)
 
 ## License attribution
 
