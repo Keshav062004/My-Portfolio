@@ -1,7 +1,7 @@
 Copyright (c) 2026 Keshav Gupta
 
 Original portfolio:
-https://portfoliioo-xi.vercel.app/
+https://keshavgupta-portfolio.vercel.app/
 
 Permission is hereby granted to use, copy, modify, and distribute this software for personal and educational purposes only, subject to the following conditions:
 
